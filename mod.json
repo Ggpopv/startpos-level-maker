@@ -1,0 +1,38 @@
+{
+  "geode": "5.9.0",
+  "gd": {
+    "win": "2.2081",
+    "mac": "2.2081",
+    "android": "2.2081",
+    "ios": "2.2081"
+  },
+  "id": "ggpopv.startpos-level-maker",
+  "name": "Startpos Level Maker",
+  "version": "1.0.0",
+  "developer": "Manus AI",
+  "description": "Export preserved Practice Mode checkpoints as Start Positions in an editable level copy.",
+  "links": {
+    "source": "https://github.com/Ggpopv/startpos-level-maker",
+    "homepage": "https://github.com/Ggpopv/startpos-level-maker"
+  },
+  "issues": {
+    "info": "Report bugs and compatibility issues on GitHub.",
+    "url": "https://github.com/Ggpopv/startpos-level-maker/issues"
+  },
+  "tags": [
+    "gameplay",
+    "editor",
+    "utility"
+  ],
+  "dependencies": {
+    "blueblock6.cleanstartpos": ">=v2.0.6"
+  },
+  "settings": {
+    "button-enabled": {
+      "name": "Show Startpos button",
+      "type": "bool",
+      "default": true,
+      "description": "Show the Startpos Level Maker button on the practice completion screen."
+    }
+  }
+}
